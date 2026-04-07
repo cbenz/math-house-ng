@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+:root {
+	font-family: 'Nunito', 'Baloo 2', 'Trebuchet MS', sans-serif;
+}
+
+html,
+body {
+	min-height: 100%;
+}
+
+body {
+	margin: 0;
+	background: radial-gradient(circle at 12% 8%, #d1fae5 0%, #f8fafc 45%, #ecfeff 100%);
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+}
+
+button,
+a {
+	touch-action: manipulation;
+}
+
+@media (max-width: 920px) {
+	html {
+		font-size: 17px;
+	}
+}
